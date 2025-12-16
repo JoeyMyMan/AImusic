@@ -1,0 +1,14 @@
+Flask==2.2.5
+spleeter==2.2.2
+librosa==0.8.1
+numpy==1.21.6
+pretty_midi==0.2.10
+music21==8.3.0
+vosk==0.3.45
+openai-whisper==20231117
+ffmpeg-python==0.2.0
+scipy==1.7.3
+soundfile==0.12.1
+resampy==0.4.2
+requests==2.31.0
+Werkzeug==2.2.3
